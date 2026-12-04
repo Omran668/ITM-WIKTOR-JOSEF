@@ -1,36 +1,49 @@
 body {
-  margin:0;
+  margin: 0;
+  background-color: #1EBDB7;
 }
 
 .bar {
-  width:100%;
-  height:100px;
-  color:black;
-  background-color:#132B4F;
-  justify-content:center;
-  align-items:center;
-  display:flex;
+  position: relative;
+  width: 100%;
+  height: 100px;
+  background-color: #132B4F;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-link {
+  position: absolute;
+  left: 30px; 
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 60px;
+  width: auto;
 }
 
 .links {
-  list-style:none;
-  margin:0;
-  padding:0;
-  display:flex;
-  flex-direction:row;
-  gap:40px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
 }
 
 .links a {
-  color:white;
-  text-decoration:none;
-  font-size:24px;
-  font-family: Verdana, Arial;
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+  font-family: Verdana, Arial, sans-serif;
   transition: transform 0.2s ease, color 0.2s ease;
-  display:inline-block;
+  display: inline-block;
 }
 
 .links a:hover {
-  color:lightgray;
+  color: lightgray;
   transform: scale(1.2);
 }
