@@ -5,4 +5,8 @@
   font-size:18px;
   font-family: Verdana, Arial;
   background-color:black;
+  display:flex;
+  flex-direction:row;
+  gap:10px;
+  justify-content:center;
 }
