@@ -1,12 +1,12 @@
 body {
   margin: 0;
-  background-color: #1EBDB7;
+  background-color: #1AB6B3;
 }
 
 .bar {
   position: relative;
   width: 100%;
-  height: 100px;
+  height: 75px;
   background-color: #132B4F;
   display: flex;
   justify-content: center;
@@ -21,8 +21,13 @@ body {
 }
 
 .logo {
-  height: 60px;
+  height: 50px;
   width: auto;
+  transition: transform 0.2s ease;
+}
+
+.logo:hover {
+    transform: scale(1.1);
 }
 
 .links {
@@ -37,7 +42,7 @@ body {
 .links a {
   color: white;
   text-decoration: none;
-  font-size: 24px;
+  font-size: 20px;
   font-family: Verdana, Arial, sans-serif;
   transition: transform 0.2s ease, color 0.2s ease;
   display: inline-block;
@@ -45,5 +50,55 @@ body {
 
 .links a:hover {
   color: lightgray;
-  transform: scale(1.2);
+  transform: scale(1.1);
+}
+
+.everything {
+    display:flex;
+    flex-direction:row;
+    gap:30px;
+    padding:2%;
+}
+
+.main {
+    width:40%;
+    height:700px;
+    background-color:#f5f7f5;
+    color:black;
+    border-radius:3px;
+    font-family:verdana, sans-serif;
+    text-align:center;
+    box-shadow: 2px 0 16px;
+    padding:5px;
+    box-sizing:border-box;
+}
+
+.right {
+    width:60%;
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+.top {
+    display:flex;
+    flex-direction:row;
+    gap:30px;
+}
+
+.box1, .box2, .box3 {
+    width:50%;
+    height:335px;
+    background-color:#f5f7f5;
+    color:black;
+    border-radius:3px;
+    font-family:verdana, sans-serif;
+    text-align:center;
+    padding:5px;
+    box-shadow: 2px 0 16px;
+    box-sizing:border-box;
+}
+
+.box3 {
+    width: 100%;
 }
