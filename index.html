@@ -7,12 +7,28 @@
     <title>Document</title>
 </head>
 <body>
+
+    <div class="bga1" id="bga1"></div>
+
+    <script>
+        window.addEventListener('load', ()=> {
+            setTimeout(() => {
+                document.getElementById('lga').classList.add('lpos');
+                document.getElementById('bga1').classList.add('bga1f');
+
+            setTimeout(() => {
+                lga.style.pointerEvents = 'auto';
+            }, 900);
+          }, 1000);
+        });
+    </script>
+
     <nav class="bar">
-        <a href="?" class="logo-link">
-            <img src="ITM.png" alt="ITM Logo" class="logo">
+        <a href="?">
+            <img src="ITM.png" alt="ITM Logo" class="lga" id="lga">
         </a>
         <ul class="links">
-            <li><a href="?">Hjem</a></li>
+            <li><a href="?">Home</a></li>
             <li><a href="?">Om oss</a></li>
             <li><a href="?">Jobbmuligheter</a></li>
             <li><a href="?">Nyheter</a></li>
