@@ -128,3 +128,14 @@ body {
   transform: translate(0, 0) scale(1.1);
   transition: transform 0.2s ease;
 }
+.lip {
+  position:fixed;
+  middle:50%;
+  left:10%;
+  width:50px;
+  transform:translate(-50%, -50%);
+  z-index: 1000;
+  transition: all 0.9s cubic-bezier(0.65, 0, 0.35, 1);
+  pointer-events:none;
+}
+
