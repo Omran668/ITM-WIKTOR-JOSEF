@@ -132,10 +132,7 @@ body {
   position:fixed;
   middle:50%;
   left:10%;
-  width:50px;
-  transform:translate(-50%, -50%);
-  z-index: 1000;
-  transition: all 0.9s cubic-bezier(0.65, 0, 0.35, 1);
-  pointer-events:none;
+  width:10px;
+
 }
 
